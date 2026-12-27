@@ -1,0 +1,10 @@
+name: ara4994
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Functional Home Office Curator — functional home office curator with annotated selection, criteria, personal rankings and local recommendations (ARA 4994, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4994:
+    main: src/main.cr

@@ -1,0 +1,33 @@
+{
+ "n": 4994,
+ "name": "Functional Home Office Curator",
+ "function": "functional home office curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#ffb703",
+ "layout": "shelf",
+ "port": 49940,
+ "defaults": [
+  46.0,
+  11.5,
+  2.0,
+  9.0
+ ],
+ "result": [
+  34.5,
+  3.83,
+  29.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (desk setups)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"28\" y=\"26\" width=\"64\" height=\"42\" rx=\"6\" fill=\"none\" stroke=\"#ffb703\" stroke-width=\"6\"/><path d=\"M60 68 v14 M40 96 h40 M60 82 v14 M22 106 h76\" stroke=\"#ffb703\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
